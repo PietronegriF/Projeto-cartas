@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #1e1b2e; color: #fff; margin: 0; }
+main { max-width: 820px; margin: 0 auto; padding: 24px; text-align: center; }
+.status { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; font-size: 1.05rem; }
+.vez { font-size: 1.2rem; font-weight: bold; color: #facc15; min-height: 30px; }
+.tabuleiro { display: flex; justify-content: center; align-items: center; gap: 20px; flex-wrap: wrap; margin: 16px 0; }
+.vs { font-size: 1.6rem; color: #facc15; }
+.slot { width: 250px; }
+
+.carta { background: #2d2a45; border: 3px solid #fff3; border-radius: 14px; padding: 10px; text-align: left; }
+.carta h2 { margin: 0 0 6px; font-size: 1.15rem; text-align: center; }
+.carta img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 8px; }
+.carta .etiqueta { display: inline-block; font-size: .7rem; font-weight: bold; padding: 2px 8px; border-radius: 99px; background: #facc15; color: #000; margin-bottom: 6px; }
+.carta .etiqueta.classeA { background: #38bdf8; }
+.carta.vencedora { border-color: #22c55e; box-shadow: 0 0 18px #22c55e88; }
+.carta.perdedora { border-color: #ef4444; opacity: .8; }
+.carta.empate { border-color: #facc15; }
+
+.atributo { display: flex; justify-content: space-between; width: 100%; margin-top: 6px; padding: 8px 10px;
+    border: 2px solid #fff3; border-radius: 8px; background: #3b3761; color: #fff; font-size: 1rem; }
+button.atributo { cursor: pointer; transition: transform .1s, border-color .1s; }
+button.atributo:hover { transform: translateX(4px); border-color: #facc15; }
+.atributo.escolhido { border-color: #facc15; background: #facc1533; }
+
+.resultado { white-space: pre-line; min-height: 70px; font-size: 1.1rem; }
+.botoes { display: flex; justify-content: center; gap: 12px; }
+.botao { padding: 10px 24px; border: 0; border-radius: 8px; background: #facc15; cursor: pointer; font-weight: bold; }
+.botao.secundario { background: #fff3; color: #fff; }
+button[hidden] { display: none; }
+.regras { margin-top: 24px; text-align: left; background: #2d2a45; padding: 12px 18px; border-radius: 10px; }
+.regras summary { cursor: pointer; font-weight: bold; }
+.carta.verso img { height: 390px; margin: 0; }

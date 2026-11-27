@@ -1,0 +1,105 @@
+{
+    "verso": "imagens/verso.svg",
+    "atributos": [
+        {
+            "chave": "forca",
+            "nome": "Força"
+        },
+        {
+            "chave": "velocidade",
+            "nome": "Velocidade"
+        },
+        {
+            "chave": "inteligencia",
+            "nome": "Inteligência"
+        }
+    ],
+    "cartas": [
+        {
+            "nome": "Dragão",
+            "imagem": "imagens/dragao.svg",
+            "forca": 10,
+            "velocidade": 7,
+            "inteligencia": 8,
+            "superTrunfo": true
+        },
+        {
+            "nome": "Fada",
+            "imagem": "imagens/fada.svg",
+            "forca": 3,
+            "velocidade": 9,
+            "inteligencia": 9,
+            "classeA": true
+        },
+        {
+            "nome": "Mago",
+            "imagem": "imagens/mago.svg",
+            "forca": 6,
+            "velocidade": 5,
+            "inteligencia": 10
+        },
+        {
+            "nome": "Cavaleiro",
+            "imagem": "imagens/cavaleiro.svg",
+            "forca": 8,
+            "velocidade": 4,
+            "inteligencia": 5
+        },
+        {
+            "nome": "Arqueiro",
+            "imagem": "imagens/arqueiro.svg",
+            "forca": 5,
+            "velocidade": 8,
+            "inteligencia": 7
+        },
+        {
+            "nome": "Goblin",
+            "imagem": "imagens/goblin.svg",
+            "forca": 3,
+            "velocidade": 6,
+            "inteligencia": 4
+        },
+        {
+            "nome": "Ogro",
+            "imagem": "imagens/ogro.svg",
+            "forca": 9,
+            "velocidade": 2,
+            "inteligencia": 2
+        },
+        {
+            "nome": "Elfo",
+            "imagem": "imagens/elfo.svg",
+            "forca": 4,
+            "velocidade": 10,
+            "inteligencia": 8
+        },
+        {
+            "nome": "Vampiro",
+            "imagem": "imagens/vampiro.svg",
+            "forca": 7,
+            "velocidade": 8,
+            "inteligencia": 9
+        },
+        {
+            "nome": "Fantasma",
+            "imagem": "imagens/fantasma.svg",
+            "forca": 2,
+            "velocidade": 7,
+            "inteligencia": 6
+        },
+        {
+            "nome": "Sereia",
+            "imagem": "imagens/sereia.svg",
+            "forca": 4,
+            "velocidade": 6,
+            "inteligencia": 9
+        },
+        {
+            "nome": "Lobisomem",
+            "imagem": "imagens/lobisomem.svg",
+            "forca": 8,
+            "velocidade": 9,
+            "inteligencia": 3
+        }
+    ]
+}
