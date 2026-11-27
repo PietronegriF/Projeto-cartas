@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Trunfo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Super Trunfo</h1>
+
+        <section class="status">
+            <p>Suas cartas: <strong id="qtdJogador">0</strong></p>
+            <p>Monte de empate: <strong id="qtdEmpate">0</strong></p>
+            <p>Computador: <strong id="qtdComputador">0</strong></p>
+        </section>
+
+        <p id="vez" class="vez">Carregando...</p>
+
+        <section class="tabuleiro">
+            <div id="cartaJogador" class="slot"></div>
+            <strong class="vs">VS</strong>
+            <div id="cartaComputador" class="slot"></div>
+        </section>
+
+        <p id="resultado" class="resultado"></p>
+
+        <div class="botoes">
+            <button id="proxima" class="botao" hidden>Próxima rodada</button>
+            <button id="reiniciar" class="botao secundario">Reiniciar</button>
+        </div>
+
+        <details class="regras">
+            <summary>Regras do jogo</summary>
+            <ul>
+                <li>As cartas são embaralhadas e divididas igualmente. Você só vê a carta do topo do seu monte.</li>
+                <li>Quem tem a vez escolhe um atributo; vence a carta com o maior valor e o vencedor leva as duas cartas.</li>
+                <li>Quem vence a rodada escolhe o atributo da próxima.</li>
+                <li>Empate: as cartas vão para o monte de empate e ficam para quem vencer a próxima rodada. Quem empatou escolhe de novo.</li>
+                <li>A carta <b>Super Trunfo</b> vence qualquer carta, exceto a de <b>Classe A</b>.</li>
+                <li>Ganha quem ficar com todas as cartas.</li>
+            </ul>
+        </details>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
